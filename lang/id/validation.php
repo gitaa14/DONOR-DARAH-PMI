@@ -1,0 +1,56 @@
+<?php
+
+// Pesan error validasi dalam Bahasa Indonesia.
+// Pesan yang tidak ada di sini otomatis memakai bahasa Inggris bawaan Laravel.
+return [
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'date' => ':attribute bukan tanggal yang valid.',
+    'integer' => ':attribute harus berupa angka bulat.',
+    'numeric' => ':attribute harus berupa angka.',
+    'boolean' => ':attribute tidak valid.',
+    'digits' => ':attribute harus :digits angka.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'unique' => ':attribute sudah terdaftar.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'before_or_equal' => ':attribute tidak boleh setelah :date.',
+    'after_or_equal' => ':attribute tidak boleh sebelum :date.',
+    'max' => [
+        'numeric' => ':attribute tidak boleh lebih dari :max.',
+        'string' => ':attribute tidak boleh lebih dari :max karakter.',
+    ],
+    'min' => [
+        'numeric' => ':attribute minimal :min.',
+        'string' => ':attribute minimal :min karakter.',
+    ],
+
+    'attributes' => [
+        'nama_lengkap' => 'Nama lengkap',
+        'nik' => 'NIK',
+        'tanggal_lahir' => 'Tanggal lahir',
+        'jenis_kelamin' => 'Jenis kelamin',
+        'no_telepon' => 'No. telepon',
+        'email' => 'Email',
+        'password' => 'Password',
+        'golongan_darah' => 'Golongan darah',
+        'rhesus' => 'Rhesus',
+        'alamat' => 'Alamat',
+        'lokasi' => 'Lokasi',
+        'tanggal' => 'Tanggal',
+        'jam' => 'Jam',
+        'permintaan_khusus' => 'Permintaan khusus',
+        'nama_pemohon' => 'Nama pemohon',
+        'jumlah_kantong' => 'Jumlah kantong',
+        'tingkat_urgensi' => 'Tingkat urgensi',
+        'tekanan_darah_sistolik' => 'Tekanan darah sistolik',
+        'tekanan_darah_diastolik' => 'Tekanan darah diastolik',
+        'kadar_hb' => 'Kadar Hb',
+        'berat_badan' => 'Berat badan',
+        'volume_ml' => 'Volume',
+        'tanggal_donor' => 'Tanggal donor',
+        'hasil_uji_saring' => 'Hasil uji saring',
+        'kode' => 'Kode registrasi',
+        'status' => 'Status',
+    ],
+];
